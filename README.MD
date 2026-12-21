@@ -1,3 +1,14 @@
+> ⚠️ **非公認フォーク / Unofficial fork** — これは [eduardoabreu81/sd-webui-prompt-all-in-one-neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo) の非公認フォークです。公式・上流とは関係ありません。
+>
+> **このフォークの修正（CSSのみ、`style.css` 末尾）:**
+> - LoRAカードのサムネイルを枠（既定100×120px）に強制フィット（`object-fit: cover`、はみ出し切り取り）
+> - ホバー情報パネルのプレビュー画像を210×252px固定にし、横長画像でパネルが巨大化する問題と、画像読み込み完了時にパネルが跳ねてずれる問題を修正
+> - パネルを `position: fixed` 化してスクロール量によるずれを解消し、カードとの隙間に透明な橋をかけてトリガーワードを押しやすくした
+> - 画面下端ではパネル内スクロール
+>
+> インストールURL: `https://github.com/tenfour2525104/sd-webui-prompt-all-in-one-neo`
+> `user.css` への追記は不要です（拡張本体の `style.css` に入っています）。
+
 <p align="center">
   <img src=".github/banner.png" alt="Banner"/>
 </p>
